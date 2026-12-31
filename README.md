@@ -11,7 +11,7 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/revengopb/FlashClientt/releases"><img src="https://img.shields.io/badge/Platform-Android%208.0%2B-3DDC84?style=for-the-badge&logo=android&logoColor=white" alt="Platform"></a>
+  <a href="https://github.com/revengopb/FlashClientt/releases"><img src="https://img.shields.io/badge/Platform-Android%20%26%20Windows-3DDC84?style=for-the-badge&logo=android&logoColor=white" alt="Platform"></a>
   <a href="#-quality-bar"><img src="https://img.shields.io/badge/100%25-Human%20Made-7C3AED?style=for-the-badge" alt="Human Made"></a>
   <a href="#-the-team"><img src="https://img.shields.io/badge/Maintained%20by-entitybrian-F59E0B?style=for-the-badge" alt="FlashClient team"></a>
   <a href="#%EF%B8%8F-private-on-purpose"><img src="https://img.shields.io/badge/Privacy-No%20Trackers-111827?style=for-the-badge" alt="Privacy"></a>
