@@ -2,11 +2,15 @@
   "name": "flashclient-windows",
   "version": "1.0.0",
   "private": true,
-  "description": "FlashClient Windows desktop launcher",
+  "description": "FlashClient Minecraft Java Edition launcher for Windows",
+  "type": "module",
   "main": "src/main.js",
   "scripts": {
     "start": "electron .",
     "build": "electron-builder --win nsis"
+  },
+  "dependencies": {
+    "eml-lib": "^2.7.4"
   },
   "devDependencies": {
     "electron": "33.4.11",
@@ -16,16 +20,18 @@
     "appId": "bond.flashclient.launcher",
     "productName": "FlashClient",
     "directories": { "output": "dist" },
-    "files": ["src/**/*", "package.json"],
+    "files": ["src/**/*", "package.json", "node_modules/**/*"],
     "win": {
       "target": [{ "target": "nsis", "arch": ["x64"] }],
       "artifactName": "FlashClient-Setup-${version}.${ext}"
     },
     "nsis": {
       "oneClick": false,
+      "perMachine": false,
       "allowToChangeInstallationDirectory": true,
       "createDesktopShortcut": true,
-      "createStartMenuShortcut": true
+      "createStartMenuShortcut": true,
+      "shortcutName": "FlashClient"
     }
   }
 }
