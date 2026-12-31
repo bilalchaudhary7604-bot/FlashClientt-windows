@@ -1,0 +1,80 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#080d18">
+<title>FlashClient</title>
+<style>
+:root{color-scheme:dark;font-family:Inter,Segoe UI,Arial,sans-serif;background:#080d18;color:#edf5ff}
+*{box-sizing:border-box}body{margin:0;min-height:100vh;background:radial-gradient(ellipse at 75% 0%,#10294a 0,transparent 38%),#080d18}
+.sidebar{position:fixed;inset:0 auto 0 0;width:235px;padding:30px 18px;background:#0a1424;border-right:1px solid #1b304a}
+.brand{font-size:22px;font-weight:900;letter-spacing:2px;color:#54b7ff;margin:4px 12px 42px}
+.nav{display:flex;align-items:center;gap:13px;padding:14px 15px;margin:7px 0;border-radius:10px;color:#9fb3cc;text-decoration:none;font-size:14px}
+.nav.active,.nav:hover{background:#142c49;color:#fff}.nav span{width:20px;text-align:center}
+main{margin-left:235px;padding:42px 5vw 60px;max-width:1500px}
+.top{display:flex;justify-content:space-between;align-items:center;margin-bottom:55px}
+.pill{border:1px solid #244568;background:#0d2036;color:#8bcaff;border-radius:30px;padding:9px 14px;font-size:12px}
+h1{font-size:42px;margin:0 0 10px;letter-spacing:-1.4px}.muted{color:#91a7c2;line-height:1.6}
+.hero{max-width:760px}.hero .muted{font-size:16px}
+.panel{margin-top:38px;padding:30px;background:linear-gradient(145deg,#101f34,#0c1728);border:1px solid #203b5a;border-radius:18px;max-width:850px;box-shadow:0 18px 55px #0003}
+.panel-head{display:flex;justify-content:space-between;align-items:center;margin-bottom:24px}
+h2{margin:0;font-size:20px}.label{display:block;font-size:13px;color:#a9bdd4;margin-bottom:10px}
+select{width:100%;padding:15px;background:#091525;border:1px solid #294563;border-radius:10px;color:#fff;font-size:15px;outline:none}
+button{border:0;border-radius:10px;padding:14px 22px;background:#1689ed;color:white;font-size:14px;font-weight:700;cursor:pointer}
+button:hover{background:#0874d2}button:disabled{opacity:.55;cursor:not-allowed}
+.actions{display:flex;gap:12px;align-items:center;margin-top:20px;flex-wrap:wrap}
+.secondary{background:#172a40;border:1px solid #2a4664}.secondary:hover{background:#203b59}
+.notice{margin-top:22px;padding:14px 16px;background:#0a192b;border:1px solid #203a57;border-radius:10px;color:#9db5d0;font-size:13px;line-height:1.6}
+.grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px;margin-top:22px;max-width:850px}
+.stat{padding:18px;background:#0d192a;border:1px solid #1b3049;border-radius:13px}.stat b{display:block;margin-bottom:6px}.stat small{color:#91a7c2}
+footer{margin-top:45px;color:#617994;font-size:12px}
+@media(max-width:800px){.sidebar{width:190px}.brand{font-size:18px}main{margin-left:190px;padding:30px 24px}h1{font-size:32px}.grid{grid-template-columns:1fr}}
+</style>
+</head>
+<body>
+<aside class="sidebar">
+  <div class="brand">FLASHCLIENT</div>
+  <a class="nav active" href="#"><span>⌂</span> Home</a>
+  <a class="nav" href="#versions"><span>▦</span> Game versions</a>
+  <a class="nav" href="#accounts"><span>◉</span> Accounts</a>
+  <a class="nav" href="#settings"><span>⚙</span> Settings</a>
+  <a class="nav" href="https://flashclient.dpdns.org/"><span>↗</span> Website</a>
+  <a class="nav" href="https://discord.gg/9Tr3CB8bE9"><span>◌</span> Discord</a>
+</aside>
+<main>
+  <div class="top"><span class="muted">WINDOWS EDITION</span><span class="pill">DESKTOP PREVIEW</span></div>
+  <section class="hero">
+    <h1>Welcome to FlashClient</h1>
+    <p class="muted">Your Minecraft Java Edition launcher for Windows. Choose a game version and manage your desktop setup.</p>
+  </section>
+  <section class="panel" id="versions">
+    <div class="panel-head"><h2>Game setup</h2><span class="pill">Windows x64</span></div>
+    <label class="label" for="version">Minecraft version</label>
+    <select id="version">
+      <option>1.21.11</option><option>1.21.10</option><option>1.21.4</option>
+      <option>1.20.6</option><option>1.20.4</option><option>1.19.4</option>
+      <option>1.18.2</option><option>1.16.5</option><option>1.12.2</option><option>1.8.9</option>
+    </select>
+    <div class="actions">
+      <button id="launch" disabled>Launch Minecraft</button>
+      <button class="secondary" id="refresh">Refresh selection</button>
+    </div>
+    <div class="notice" id="status" role="status">Desktop interface loaded. Game installation, Microsoft sign-in, mod-loader setup and launching are not connected yet.</div>
+  </section>
+  <div class="grid">
+    <div class="stat"><b>Java Edition</b><small>Desktop launcher target</small></div>
+    <div class="stat"><b>Windows x64</b><small>Installer package target</small></div>
+    <div class="stat"><b>FlashClient</b><small>Version 1.0.0 preview</small></div>
+  </div>
+  <footer>FlashClient Windows • Built with Electron</footer>
+</main>
+<script>
+const version = document.getElementById("version");
+const status = document.getElementById("status");
+document.getElementById("refresh").addEventListener("click", () => {
+  status.textContent = "Selected Minecraft version: " + version.value + ". Game launching is not enabled in this preview build.";
+});
+</script>
+</body>
+</html>
