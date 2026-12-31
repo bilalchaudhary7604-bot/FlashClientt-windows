@@ -5,7 +5,7 @@
 </p>
 
 <p align="center">
-  <strong>✨ 🚀 FLASHCLIENT LAUNCHER</strong><br>
+  <strong>✨ 🚀 FLASHCLIENT</strong><br>
   <em>Minecraft: Java Edition on Android</em><br>
   Minecraft: Java Edition launcher for Android.
 </p>
@@ -20,9 +20,9 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/revengopb/FlashClientt/releases"><img src="https://img.shields.io/github/downloads/revengopb/FlashClient-launcher/total?style=for-the-badge&label=TOTAL%20DOWNLOADS&color=C8102E&logo=github&logoColor=white" alt="Total downloads across every release"></a>
-  <a href="https://github.com/revengopb/FlashClientt/releases/latest"><img src="https://img.shields.io/github/downloads/revengopb/FlashClient-launcher/latest/total?style=for-the-badge&label=THIS%20RELEASE&color=101014&logo=android&logoColor=3DDC84" alt="Downloads of the latest release"></a>
-  <a href="https://github.com/revengopb/FlashClientt/releases/latest"><img src="https://img.shields.io/github/v/release/revengopb/FlashClient-launcher?style=for-the-badge&label=LATEST&color=C8102E" alt="Latest release"></a>
+  <a href="https://github.com/revengopb/FlashClientt/releases"><img src="https://img.shields.io/github/downloads/revengopb/FlashClientt/total?style=for-the-badge&label=TOTAL%20DOWNLOADS&color=C8102E&logo=github&logoColor=white" alt="Total downloads across every release"></a>
+  <a href="https://github.com/revengopb/FlashClientt/releases/latest"><img src="https://img.shields.io/github/downloads/revengopb/FlashClientt/latest/total?style=for-the-badge&label=THIS%20RELEASE&color=101014&logo=android&logoColor=3DDC84" alt="Downloads of the latest release"></a>
+  <a href="https://github.com/revengopb/FlashClientt/releases/latest"><img src="https://img.shields.io/github/v/release/revengopb/FlashClientt?style=for-the-badge&label=LATEST&color=C8102E" alt="Latest release"></a>
   <a href="https://flashclient.dpdns.org"><img src="https://img.shields.io/badge/Website-Live-C8102E?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Website"></a>
 </p>
 
@@ -189,7 +189,7 @@ FlashClient consolidates instance optimization, engine selection, profile custom
 
 <p align="center">
   <a href="https://github.com/revengopb"><img src="https://img.shields.io/badge/GitHub-revengopb-101014?style=for-the-badge&logo=github&logoColor=white" alt="GitHub profile"></a>
-  <a href="https://flashclient.dpdns.org"><img src="https://img.shields.io/badge/Website-FlashClient%20Launcher-C8102E?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Website"></a>
+  <a href="https://flashclient.dpdns.org"><img src="https://img.shields.io/badge/Website-FlashClient-C8102E?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Website"></a>
   <a href="https://discord.gg/9Tr3CB8bE9"><img src="https://img.shields.io/badge/Discord-Say%20hello-5865F2?style=for-the-badge&logo=discord&logoColor=white" alt="Discord"></a>
 </p>
 
