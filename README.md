@@ -1,7 +1,7 @@
-# FlashClient Launcher — Minecraft: Java Edition on Android
+# FlashClient — Minecraft: Java Edition on Android
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/revengopb/FlashClientt/flashclient-access-check/app_pojavlauncher/src/main/res/drawable-nodpi/ic_flashclient_icon.jpg" alt="FlashClient Launcher’s new hand-drawn A logo" width="240" />
+  <img src="https://raw.githubusercontent.com/revengopb/FlashClientt/flashclient-access-check/app_pojavlauncher/src/main/res/drawable-nodpi/ic_flashclient_icon.jpg" alt="FlashClient Santa logo" width="240" />
 </p>
 
 <p align="center">
@@ -11,25 +11,25 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/revengopb/FlashClient-launcher/releases"><img src="https://img.shields.io/badge/Platform-Android%208.0%2B-3DDC84?style=for-the-badge&logo=android&logoColor=white" alt="Platform"></a>
+  <a href="https://github.com/revengopb/FlashClientt/releases"><img src="https://img.shields.io/badge/Platform-Android%208.0%2B-3DDC84?style=for-the-badge&logo=android&logoColor=white" alt="Platform"></a>
   <a href="#-quality-bar"><img src="https://img.shields.io/badge/100%25-Human%20Made-7C3AED?style=for-the-badge" alt="Human Made"></a>
-  <a href="#-the-team"><img src="https://img.shields.io/badge/Maintained%20by-entitybrian-F59E0B?style=for-the-badge" alt="Team"></a>
+  <a href="#-the-team"><img src="https://img.shields.io/badge/Maintained%20by-entitybrian-F59E0B?style=for-the-badge" alt="FlashClient team"></a>
   <a href="#%EF%B8%8F-private-on-purpose"><img src="https://img.shields.io/badge/Privacy-No%20Trackers-111827?style=for-the-badge" alt="Privacy"></a>
   <a href="LICENSE"><img src="https://img.shields.io/badge/License-GPL--3.0-blue?style=for-the-badge" alt="License"></a>
   <a href="https://discord.gg/9Tr3CB8bE9"><img src="https://img.shields.io/badge/Discord-Community%20%26%20suggestions-5865F2?style=for-the-badge&logo=discord&logoColor=white" alt="Discord"></a>
 </p>
 
 <p align="center">
-  <a href="https://github.com/revengopb/FlashClient-launcher/releases"><img src="https://img.shields.io/github/downloads/revengopb/FlashClient-launcher/total?style=for-the-badge&label=TOTAL%20DOWNLOADS&color=C8102E&logo=github&logoColor=white" alt="Total downloads across every release"></a>
-  <a href="https://github.com/revengopb/FlashClient-launcher/releases/latest"><img src="https://img.shields.io/github/downloads/revengopb/FlashClient-launcher/latest/total?style=for-the-badge&label=THIS%20RELEASE&color=101014&logo=android&logoColor=3DDC84" alt="Downloads of the latest release"></a>
-  <a href="https://github.com/revengopb/FlashClient-launcher/releases/latest"><img src="https://img.shields.io/github/v/release/revengopb/FlashClient-launcher?style=for-the-badge&label=LATEST&color=C8102E" alt="Latest release"></a>
-  <a href="https://revengopb.github.io/FlashClient-launcher/"><img src="https://img.shields.io/badge/Website-Live-C8102E?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Website"></a>
+  <a href="https://github.com/revengopb/FlashClientt/releases"><img src="https://img.shields.io/github/downloads/revengopb/FlashClient-launcher/total?style=for-the-badge&label=TOTAL%20DOWNLOADS&color=C8102E&logo=github&logoColor=white" alt="Total downloads across every release"></a>
+  <a href="https://github.com/revengopb/FlashClientt/releases/latest"><img src="https://img.shields.io/github/downloads/revengopb/FlashClient-launcher/latest/total?style=for-the-badge&label=THIS%20RELEASE&color=101014&logo=android&logoColor=3DDC84" alt="Downloads of the latest release"></a>
+  <a href="https://github.com/revengopb/FlashClientt/releases/latest"><img src="https://img.shields.io/github/v/release/revengopb/FlashClient-launcher?style=for-the-badge&label=LATEST&color=C8102E" alt="Latest release"></a>
+  <a href="https://flashclient.dpdns.org"><img src="https://img.shields.io/badge/Website-Live-C8102E?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Website"></a>
 </p>
 
 ***
 
 > ⚠️ **CRITICAL PROJECT REBOOT NOTICE (READ FIRST)**  
-> The legacy codebase of FlashClient Launcher was completely discontinued and deleted by the developer due to unfixable internal architectural bugs. **This repository represents a completely fresh, optimized, written-from-scratch codebase.** Any historical download pages, third-party mirrors (such as old Appteka links), or legacy forks referencing old builds are completely obsolete and broken. **This is the single official, live, and actively maintained repository for FlashClient Launcher.**
+> The legacy codebase of FlashClient was completely discontinued and deleted by the developer due to unfixable internal architectural bugs. **This repository represents a completely fresh, optimized, written-from-scratch codebase.** Any historical download pages, third-party mirrors (such as old Appteka links), or legacy forks referencing old builds are completely obsolete and broken. **This is the single official, live, and actively maintained repository for FlashClient.**
 
 ***
 
@@ -93,7 +93,7 @@ The current Android application IDs are `net.al.flashclientlauncher` (release), 
 ---
 
 ## 🏆 Why FlashClient?
-FlashClient Launcher brings Minecraft: Java Edition instances, renderers, accounts, and optimization tools neatly together under a single native Android client. 
+FlashClient brings Minecraft: Java Edition instances, renderers, accounts, and optimization tools neatly together under a single native Android client. 
 
 This is **not** a generic, automated app template. This is **not** a bloated team product with commercial analytics trackers bolted onto the side. It is a well-developed, frequently optimized launcher written and deeply tested by its sole owner on multiple physical test phones to ensure that the code which ships is the code that actually runs fluidly in your hands.
 
@@ -133,7 +133,7 @@ FlashClient respects user privacy. Your worlds are yours. Your accounts are your
 
 ---
 
-## 📋 Full Feature List## 📋 Full Feature List
+## 📋 Full Feature List
 
 ### ▶ Play
 *   Unified Play hub linking your file path library and recent worlds together.
@@ -153,7 +153,7 @@ FlashClient respects user privacy. Your worlds are yours. Your accounts are your
 *   Direct version-by-version engine adjustments.
 *   Global memory sliders alongside discrete system profiling tools.
 *   Multi-language file maps.
-*   Clean about documentation confirming project ownership under **entitybrian**.
+*   Clean about documentation for the FlashClient project.
 *   Direct version updates using a strict GitHub Releases API lookup.
 
 ### 🎮 In-Game Controls & System Utilities
@@ -182,14 +182,14 @@ FlashClient consolidates instance optimization, engine selection, profile custom
 
 ## 👥 The Team
 <p align="center">
-  <img src="https://raw.githubusercontent.com/revengopb/FlashClientt/flashclient-access-check/app_pojavlauncher/src/main/res/drawable-nodpi/ic_flashclient_icon.jpg" width="140" alt="entitybrian" style="border-radius:50%"><br>
+  <img src="https://raw.githubusercontent.com/revengopb/FlashClientt/flashclient-access-check/app_pojavlauncher/src/main/res/drawable-nodpi/ic_flashclient_icon.jpg" width="140" alt="FlashClient logo" style="border-radius:50%"><br>
   <strong>entitybrian</strong><br>
-  <sub>Owner · Core Developer · Tester · Maintainer</sub>
+  <sub>Project · Development · Community</sub>
 </p>
 
 <p align="center">
-  <a href="https://github.com/revengopb"><img src="https://img.shields.io/badge/GitHub-entitybrian69--bit-101014?style=for-the-badge&logo=github&logoColor=white" alt="GitHub profile"></a>
-  <a href="https://revengopb.github.io/FlashClient-launcher/"><img src="https://img.shields.io/badge/Website-FlashClient%20Launcher-C8102E?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Website"></a>
+  <a href="https://github.com/revengopb"><img src="https://img.shields.io/badge/GitHub-revengopb-101014?style=for-the-badge&logo=github&logoColor=white" alt="GitHub profile"></a>
+  <a href="https://flashclient.dpdns.org"><img src="https://img.shields.io/badge/Website-FlashClient%20Launcher-C8102E?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Website"></a>
   <a href="https://discord.gg/9Tr3CB8bE9"><img src="https://img.shields.io/badge/Discord-Say%20hello-5865F2?style=for-the-badge&logo=discord&logoColor=white" alt="Discord"></a>
 </p>
 
@@ -203,15 +203,15 @@ That is why the product stays coherent: the people who add offline capes are the
 
 ## 📥 Install
 
-1. Download the latest APK from [Releases](https://github.com/revengopb/FlashClient-launcher/releases).
+1. Download the latest APK from [Releases](https://github.com/revengopb/FlashClientt/releases).
 2. Allow install from this source in Android settings.
 3. Open FlashClient, add an offline account or sign in with Microsoft, equip a skin and cape, and play.
 
 **Requires Android 8.0+.** Best on 4 GB RAM or more.
 
-**FlashClient Nightly** builds from CI are for testing — all non-release updates and testing land on that APK: [FlashClient-Nightly.apk](https://github.com/revengopb/FlashClient-launcher/releases/download/debug-latest/FlashClient-Nightly.apk). Release builds are the ones to keep.
+**FlashClient Nightly** builds from CI are for testing — all non-release updates and testing land on that APK: [FlashClient-Nightly.apk](https://github.com/revengopb/FlashClientt/releases/download/debug-latest/FlashClient-Nightly.apk). Release builds are the ones to keep.
 
-🌐 **Website:** <https://revengopb.github.io/FlashClient-launcher/> — screenshots, the full renderer lineup, a setup guide and an FAQ.
+🌐 **Website:** <https://flashclient.dpdns.org> — screenshots, the full renderer lineup, a setup guide and an FAQ.
 
 ---
 
@@ -248,7 +248,7 @@ This is a small project. Help is still welcome.
 
 GPL-3.0. See [LICENSE](LICENSE).
 
-Minecraft is a trademark of Mojang Synergies AB. FlashClient Launcher is an independent project and is not affiliated with, endorsed by, or associated with Mojang or Microsoft.
+Minecraft is a trademark of Mojang Synergies AB. FlashClient is an independent project and is not affiliated with, endorsed by, or associated with Mojang or Microsoft.
 
 ---
 
@@ -258,6 +258,6 @@ Minecraft is a trademark of Mojang Synergies AB. FlashClient Launcher is an inde
 
 **Configurable renderers. Private by design. Offline accounts and capes. Updated with care.**
 
-🌐 **[Website](https://revengopb.github.io/FlashClient-launcher/)** · 💬 **[Discord](https://discord.gg/9Tr3CB8bE9)** · ⭐ [Star FlashClient](https://github.com/revengopb/FlashClient-launcher) · 📦 [Get the APK](https://github.com/revengopb/FlashClient-launcher/releases)
+🌐 **[Website](https://flashclient.dpdns.org)** · 💬 **[Discord](https://discord.gg/9Tr3CB8bE9)** · ⭐ [Star FlashClient](https://github.com/revengopb/FlashClientt) · 📦 [Get the APK](https://github.com/revengopb/FlashClientt/releases)
 
 </div>
