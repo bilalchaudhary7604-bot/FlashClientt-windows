@@ -1,41 +1,41 @@
-# Aerix Launcher — Minecraft: Java Edition on Android
+# FlashClient Launcher — Minecraft: Java Edition on Android
 
 <p align="center">
-  <img src="assets/aerix-launcher-logo.png" alt="Aerix Launcher’s new hand-drawn A logo" width="240" />
+  <img src="https://raw.githubusercontent.com/revengopb/FlashClientt/flashclient-access-check/app_pojavlauncher/src/main/res/drawable-nodpi/ic_flashclient_icon.jpg" alt="FlashClient Launcher’s new hand-drawn A logo" width="240" />
 </p>
 
 <p align="center">
-  <strong>✨ 🚀 AERIX LAUNCHER</strong><br>
+  <strong>✨ 🚀 FLASHCLIENT LAUNCHER</strong><br>
   <em>Minecraft: Java Edition on Android</em><br>
-  Hand-built. Privately kept. Tested on real phones. Maintained by its owner.
+  Minecraft: Java Edition launcher for Android.
 </p>
 
 <p align="center">
-  <a href="https://github.com/entitybrian69-bit/Aerix-launcher/releases"><img src="https://img.shields.io/badge/Platform-Android%208.0%2B-3DDC84?style=for-the-badge&logo=android&logoColor=white" alt="Platform"></a>
+  <a href="https://github.com/revengopb/FlashClient-launcher/releases"><img src="https://img.shields.io/badge/Platform-Android%208.0%2B-3DDC84?style=for-the-badge&logo=android&logoColor=white" alt="Platform"></a>
   <a href="#-quality-bar"><img src="https://img.shields.io/badge/100%25-Human%20Made-7C3AED?style=for-the-badge" alt="Human Made"></a>
   <a href="#-the-team"><img src="https://img.shields.io/badge/Maintained%20by-entitybrian-F59E0B?style=for-the-badge" alt="Team"></a>
   <a href="#%EF%B8%8F-private-on-purpose"><img src="https://img.shields.io/badge/Privacy-No%20Trackers-111827?style=for-the-badge" alt="Privacy"></a>
   <a href="LICENSE"><img src="https://img.shields.io/badge/License-GPL--3.0-blue?style=for-the-badge" alt="License"></a>
-  <a href="https://discord.gg/RS7q9KaCm6"><img src="https://img.shields.io/badge/Discord-Community%20%26%20suggestions-5865F2?style=for-the-badge&logo=discord&logoColor=white" alt="Discord"></a>
+  <a href="https://discord.gg/9Tr3CB8bE9"><img src="https://img.shields.io/badge/Discord-Community%20%26%20suggestions-5865F2?style=for-the-badge&logo=discord&logoColor=white" alt="Discord"></a>
 </p>
 
 <p align="center">
-  <a href="https://github.com/entitybrian69-bit/Aerix-launcher/releases"><img src="https://img.shields.io/github/downloads/entitybrian69-bit/Aerix-launcher/total?style=for-the-badge&label=TOTAL%20DOWNLOADS&color=C8102E&logo=github&logoColor=white" alt="Total downloads across every release"></a>
-  <a href="https://github.com/entitybrian69-bit/Aerix-launcher/releases/latest"><img src="https://img.shields.io/github/downloads/entitybrian69-bit/Aerix-launcher/latest/total?style=for-the-badge&label=THIS%20RELEASE&color=101014&logo=android&logoColor=3DDC84" alt="Downloads of the latest release"></a>
-  <a href="https://github.com/entitybrian69-bit/Aerix-launcher/releases/latest"><img src="https://img.shields.io/github/v/release/entitybrian69-bit/Aerix-launcher?style=for-the-badge&label=LATEST&color=C8102E" alt="Latest release"></a>
-  <a href="https://entitybrian69-bit.github.io/Aerix-launcher/"><img src="https://img.shields.io/badge/Website-Live-C8102E?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Website"></a>
+  <a href="https://github.com/revengopb/FlashClient-launcher/releases"><img src="https://img.shields.io/github/downloads/revengopb/FlashClient-launcher/total?style=for-the-badge&label=TOTAL%20DOWNLOADS&color=C8102E&logo=github&logoColor=white" alt="Total downloads across every release"></a>
+  <a href="https://github.com/revengopb/FlashClient-launcher/releases/latest"><img src="https://img.shields.io/github/downloads/revengopb/FlashClient-launcher/latest/total?style=for-the-badge&label=THIS%20RELEASE&color=101014&logo=android&logoColor=3DDC84" alt="Downloads of the latest release"></a>
+  <a href="https://github.com/revengopb/FlashClient-launcher/releases/latest"><img src="https://img.shields.io/github/v/release/revengopb/FlashClient-launcher?style=for-the-badge&label=LATEST&color=C8102E" alt="Latest release"></a>
+  <a href="https://revengopb.github.io/FlashClient-launcher/"><img src="https://img.shields.io/badge/Website-Live-C8102E?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Website"></a>
 </p>
 
 ***
 
 > ⚠️ **CRITICAL PROJECT REBOOT NOTICE (READ FIRST)**  
-> The legacy codebase of Aerix Launcher was completely discontinued and deleted by the developer due to unfixable internal architectural bugs. **This repository represents a completely fresh, optimized, written-from-scratch codebase.** Any historical download pages, third-party mirrors (such as old Appteka links), or legacy forks referencing old builds are completely obsolete and broken. **This is the single official, live, and actively maintained repository for Aerix Launcher.**
+> The legacy codebase of FlashClient Launcher was completely discontinued and deleted by the developer due to unfixable internal architectural bugs. **This repository represents a completely fresh, optimized, written-from-scratch codebase.** Any historical download pages, third-party mirrors (such as old Appteka links), or legacy forks referencing old builds are completely obsolete and broken. **This is the single official, live, and actively maintained repository for FlashClient Launcher.**
 
 ***
 
 ## Android package and existing data
 
-The current Android application IDs are `net.al.aerixlauncher` (release), `net.al.aerixlauncher.debug` (testing), and `net.al.aerixlauncher.pub` (nightly). This replaces the previous Aerix IDs under `net.kdt.pojavlaunch`. Android treats the new ID as a separate app: it will not update an old install or automatically copy private app data. On Android 10 and newer, use the first-run import prompt or **Settings → Import data** to copy supported game files, instances, and control maps; Android 9 and older already share the game-data folder. Accounts, sign-in tokens, preferences, and runtimes do not transfer, so sign in again and download runtimes as needed. Keep the old app installed until the new one is verified. Debug and release builds also remain separate apps and cannot update each other. See [the migration guide](docs/APP_ID_MIGRATION.md) for step-by-step instructions.
+The current Android application IDs are `net.al.flashclientlauncher` (release), `net.al.flashclientlauncher.debug` (testing), and `net.al.flashclientlauncher.pub` (nightly). This replaces the previous FlashClient IDs under `net.kdt.pojavlaunch`. Android treats the new ID as a separate app: it will not update an old install or automatically copy private app data. On Android 10 and newer, use the first-run import prompt or **Settings → Import data** to copy supported game files, instances, and control maps; Android 9 and older already share the game-data folder. Accounts, sign-in tokens, preferences, and runtimes do not transfer, so sign in again and download runtimes as needed. Keep the old app installed until the new one is verified. Debug and release builds also remain separate apps and cannot update each other. See [the migration guide](docs/APP_ID_MIGRATION.md) for step-by-step instructions.
 
 ## 🗺️ Quick Links
 <p align="center">
@@ -54,9 +54,9 @@ The current Android application IDs are `net.al.aerixlauncher` (release), `net.a
 
 ![Home](assets/screenshots/readme-01-home.jpg)
 
-**Aerix Client**
+**FlashClient Client**
 
-![Aerix Client](assets/screenshots/readme-02-aerix-client.jpg)
+![FlashClient Client](assets/screenshots/readme-02-flashclient-client.jpg)
 
 **Create New Instance**
 
@@ -92,8 +92,8 @@ The current Android application IDs are `net.al.aerixlauncher` (release), `net.a
 
 ---
 
-## 🏆 Why Aerix?
-Aerix Launcher brings Minecraft: Java Edition instances, renderers, accounts, and optimization tools neatly together under a single native Android client. 
+## 🏆 Why FlashClient?
+FlashClient Launcher brings Minecraft: Java Edition instances, renderers, accounts, and optimization tools neatly together under a single native Android client. 
 
 This is **not** a generic, automated app template. This is **not** a bloated team product with commercial analytics trackers bolted onto the side. It is a well-developed, frequently optimized launcher written and deeply tested by its sole owner on multiple physical test phones to ensure that the code which ships is the code that actually runs fluidly in your hands.
 
@@ -102,10 +102,10 @@ This is **not** a generic, automated app template. This is **not** a bloated tea
 ---
 
 ## ⚙️ Tools For Your Setup
-Aerix natively organizes launcher layouts, renderer stacks, and instance folders inside one clean workspace.
+FlashClient natively organizes launcher layouts, renderer stacks, and instance folders inside one clean workspace.
 
 *   **⚡ Quick Access:** Your most recently launched singleplayer worlds and instances stay right on the main dashboard.
-*   **🧩 Serious Render Stack:** Pick the exact engine that maps to your SoC. LTW and LTW Legacy are built completely from source in this repository (covering Minecraft 1.17+ and 1.8–1.16.5 respectively), alongside GL4ES, VirGL, Zink-class (Vulkan), and Mesa architectures. Aerix bundles dual VGPU parameters for 1.16.5 and older, and picks the renderer from the game version: **1.17 and newer start on LTW, anything below 1.17 starts on Emesis**, with the choice written onto each instance and never taken from a manual pick.
+*   **🧩 Serious Render Stack:** Pick the exact engine that maps to your SoC. LTW and LTW Legacy are built completely from source in this repository (covering Minecraft 1.17+ and 1.8–1.16.5 respectively), alongside GL4ES, VirGL, Zink-class (Vulkan), and Mesa architectures. FlashClient bundles dual VGPU parameters for 1.16.5 and older, and picks the renderer from the game version: **1.17 and newer start on LTW, anything below 1.17 starts on Emesis**, with the choice written onto each instance and never taken from a manual pick.
 *   **🧮 Smart RAM Allocation:** A global memory allocation slider paired with per-instance overrides for running dense modpacks.
 *   **📱 Universal UI Pass:** Responsive UI scaling, menu layouts, skins, and launch hooks are verified across multiple device displays.
 *   **🛠️ Agile Deployment:** Polish passes and bug fixes land regularly, with an open automated check hook mapping straight to the GitHub Releases API.
@@ -113,10 +113,10 @@ Aerix natively organizes launcher layouts, renderer stacks, and instance folders
 ---
 
 ## 🛡️ Private. On Purpose.
-Aerix respects user privacy. Your worlds are yours. Your accounts are yours. Aerix does not take a cut or a look at either.
+FlashClient respects user privacy. Your worlds are yours. Your accounts are yours. FlashClient does not take a cut or a look at either.
 
 *   🚫 **No Ads:** No popups, banners, or monetization layers.
-*   🚫 **No Network Telemetry:** nothing here uploads cosmetic or appearance state on its own. The optional Aerix Client HUD snapshot is disabled by default, requires a local opt-in file, and remains in that instance's `config/` folder; it is not uploaded anywhere.
+*   🚫 **No Network Telemetry:** nothing here uploads cosmetic or appearance state on its own. The optional FlashClient Client HUD snapshot is disabled by default, requires a local opt-in file, and remains in that instance's `config/` folder; it is not uploaded anywhere.
 *   🚫 **No Harvesting:** No credential logging or advertising profile is created by the launcher.
 *   🔒 **Local-First Security:** Profiles, custom skins, and capes remain on device unless you deliberately use an account, skin service, or social feature that requests a remote connection. Nothing cosmetic adds a network endpoint of its own.
 *   📦 **GPL-3.0 Verification:** Fully open-source code so the internal application mechanics are completely inspectable by anyone.
@@ -169,33 +169,33 @@ Aerix respects user privacy. Your worlds are yours. Your accounts are yours. Aer
 
 ## 🛡️ Quality Bar
 *   **100% Human-Coded:** Pure handcrafted layout structure. No automated wrappers, no AI passes filling in layouts, and no generated scrap.
-*   **Owner Maintained:** The person who writes the modules is the person tracking issues, fixing dependencies, and addressing community reports.
+*   **Owner Maintained:** FlashClient development and maintenance updates are tracked in this repository.
 *   **Multi-Device Validation:** Built builds are rigorously evaluated on a cluster of different hardware configurations before moving into stable branches.
-*   **Continuous Testing:** Aerix Nightly CI compiles on every commit and incoming pull request to safeguard against silent deployment breaks.
+*   **Continuous Testing:** FlashClient Nightly CI compiles on every commit and incoming pull request to safeguard against silent deployment breaks.
 
 ---
 
-## 🧰 Aerix at a Glance
-Aerix consolidates instance optimization, engine selection, profile customization, and in-app asset downloads inside an easy-to-use Android application packaging. Our code is distributed under the GNU General Public License v3.0, and our statements outline real capabilities without making generic, platform-wide marketing performance claims.
+## 🧰 FlashClient at a Glance
+FlashClient consolidates instance optimization, engine selection, profile customization, and in-app asset downloads inside an easy-to-use Android application packaging. Our code is distributed under the GNU General Public License v3.0, and our statements outline real capabilities without making generic, platform-wide marketing performance claims.
 
 ---
 
 ## 👥 The Team
 <p align="center">
-  <img src="assets/team/entitybrian.jpg" width="140" alt="entitybrian" style="border-radius:50%"><br>
+  <img src="https://raw.githubusercontent.com/revengopb/FlashClientt/flashclient-access-check/app_pojavlauncher/src/main/res/drawable-nodpi/ic_flashclient_icon.jpg" width="140" alt="entitybrian" style="border-radius:50%"><br>
   <strong>entitybrian</strong><br>
   <sub>Owner · Core Developer · Tester · Maintainer</sub>
 </p>
 
 <p align="center">
-  <a href="https://github.com/entitybrian69-bit"><img src="https://img.shields.io/badge/GitHub-entitybrian69--bit-101014?style=for-the-badge&logo=github&logoColor=white" alt="GitHub profile"></a>
-  <a href="https://entitybrian69-bit.github.io/Aerix-launcher/"><img src="https://img.shields.io/badge/Website-Aerix%20Launcher-C8102E?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Website"></a>
-  <a href="https://discord.gg/RS7q9KaCm6"><img src="https://img.shields.io/badge/Discord-Say%20hello-5865F2?style=for-the-badge&logo=discord&logoColor=white" alt="Discord"></a>
+  <a href="https://github.com/revengopb"><img src="https://img.shields.io/badge/GitHub-entitybrian69--bit-101014?style=for-the-badge&logo=github&logoColor=white" alt="GitHub profile"></a>
+  <a href="https://revengopb.github.io/FlashClient-launcher/"><img src="https://img.shields.io/badge/Website-FlashClient%20Launcher-C8102E?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Website"></a>
+  <a href="https://discord.gg/9Tr3CB8bE9"><img src="https://img.shields.io/badge/Discord-Say%20hello-5865F2?style=for-the-badge&logo=discord&logoColor=white" alt="Discord"></a>
 </p>
 
-entitybrian designs, writes, tests, and ships Aerix Launcher.
+FlashClient is developed and maintained in this repository.
 
-No studio. No outsourced UI. No AI pass that “fills in the screens.”
+Open-source development, community feedback, and ongoing improvements.
 
 That is why the product stays coherent: the people who add offline capes are the people who check them on another phone, and who cut a release when it is actually ready.
 
@@ -203,15 +203,15 @@ That is why the product stays coherent: the people who add offline capes are the
 
 ## 📥 Install
 
-1. Download the latest APK from [Releases](https://github.com/entitybrian69-bit/Aerix-launcher/releases).
+1. Download the latest APK from [Releases](https://github.com/revengopb/FlashClient-launcher/releases).
 2. Allow install from this source in Android settings.
-3. Open Aerix, add an offline account or sign in with Microsoft, equip a skin and cape, and play.
+3. Open FlashClient, add an offline account or sign in with Microsoft, equip a skin and cape, and play.
 
 **Requires Android 8.0+.** Best on 4 GB RAM or more.
 
-**Aerix Nightly** builds from CI are for testing — all non-release updates and testing land on that APK: [Aerix-Nightly.apk](https://github.com/entitybrian69-bit/Aerix-launcher/releases/download/debug-latest/Aerix-Nightly.apk). Release builds are the ones to keep.
+**FlashClient Nightly** builds from CI are for testing — all non-release updates and testing land on that APK: [FlashClient-Nightly.apk](https://github.com/revengopb/FlashClient-launcher/releases/download/debug-latest/FlashClient-Nightly.apk). Release builds are the ones to keep.
 
-🌐 **Website:** <https://entitybrian69-bit.github.io/Aerix-launcher/> — screenshots, the full renderer lineup, a setup guide and an FAQ.
+🌐 **Website:** <https://revengopb.github.io/FlashClient-launcher/> — screenshots, the full renderer lineup, a setup guide and an FAQ.
 
 ---
 
@@ -219,7 +219,7 @@ That is why the product stays coherent: the people who add offline capes are the
 
 Settings → About → Check for update.
 
-Aerix asks the GitHub Releases API, compares your build, and points you at the newest APK. No mystery JSON. No dead link.
+FlashClient asks the GitHub Releases API, compares your build, and points you at the newest APK. No mystery JSON. No dead link.
 
 ---
 
@@ -236,11 +236,11 @@ This is a small project. Help is still welcome.
 
 ## 💬 Community and suggestions
 
-**Discord channel** — join to talk with other Aerix users, report a problem, and suggest what should land next.
+**Discord channel** — join to talk with other FlashClient users, report a problem, and suggest what should land next.
 
-[![Discord](https://img.shields.io/badge/Discord-Join%20the%20channel-5865F2?style=for-the-badge&logo=discord&logoColor=white)](https://discord.gg/RS7q9KaCm6)
+[![Discord](https://img.shields.io/badge/Discord-Join%20the%20channel-5865F2?style=for-the-badge&logo=discord&logoColor=white)](https://discord.gg/9Tr3CB8bE9)
 
-**Invite link:** <https://discord.gg/RS7q9KaCm6>
+**Invite link:** <https://discord.gg/9Tr3CB8bE9>
 
 ---
 
@@ -248,7 +248,7 @@ This is a small project. Help is still welcome.
 
 GPL-3.0. See [LICENSE](LICENSE).
 
-Minecraft is a trademark of Mojang Synergies AB. Aerix Launcher is an independent project and is not affiliated with, endorsed by, or associated with Mojang or Microsoft.
+Minecraft is a trademark of Mojang Synergies AB. FlashClient Launcher is an independent project and is not affiliated with, endorsed by, or associated with Mojang or Microsoft.
 
 ---
 
@@ -258,6 +258,6 @@ Minecraft is a trademark of Mojang Synergies AB. Aerix Launcher is an independen
 
 **Configurable renderers. Private by design. Offline accounts and capes. Updated with care.**
 
-🌐 **[Website](https://entitybrian69-bit.github.io/Aerix-launcher/)** · 💬 **[Discord](https://discord.gg/RS7q9KaCm6)** · ⭐ [Star Aerix](https://github.com/entitybrian69-bit/Aerix-launcher) · 📦 [Get the APK](https://github.com/entitybrian69-bit/Aerix-launcher/releases)
+🌐 **[Website](https://revengopb.github.io/FlashClient-launcher/)** · 💬 **[Discord](https://discord.gg/9Tr3CB8bE9)** · ⭐ [Star FlashClient](https://github.com/revengopb/FlashClient-launcher) · 📦 [Get the APK](https://github.com/revengopb/FlashClient-launcher/releases)
 
 </div>
