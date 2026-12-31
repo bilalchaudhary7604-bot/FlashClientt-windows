@@ -1,80 +1,190 @@
 <!doctype html>
 <html lang="en">
 <head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width,initial-scale=1">
-<meta name="theme-color" content="#080d18">
-<title>FlashClient</title>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#080d18"><title>FlashClient</title>
 <style>
 :root{color-scheme:dark;font-family:Inter,Segoe UI,Arial,sans-serif;background:#080d18;color:#edf5ff}
-*{box-sizing:border-box}body{margin:0;min-height:100vh;background:radial-gradient(ellipse at 75% 0%,#10294a 0,transparent 38%),#080d18}
-.sidebar{position:fixed;inset:0 auto 0 0;width:235px;padding:30px 18px;background:#0a1424;border-right:1px solid #1b304a}
+*{box-sizing:border-box}body{margin:0;min-height:100vh;background:radial-gradient(ellipse at 76% 0%,#12345a 0,transparent 40%),#080d18}
+.sidebar{position:fixed;inset:0 auto 0 0;width:230px;padding:30px 18px;background:#0a1424;border-right:1px solid #1b304a}
 .brand{font-size:22px;font-weight:900;letter-spacing:2px;color:#54b7ff;margin:4px 12px 42px}
-.nav{display:flex;align-items:center;gap:13px;padding:14px 15px;margin:7px 0;border-radius:10px;color:#9fb3cc;text-decoration:none;font-size:14px}
-.nav.active,.nav:hover{background:#142c49;color:#fff}.nav span{width:20px;text-align:center}
-main{margin-left:235px;padding:42px 5vw 60px;max-width:1500px}
-.top{display:flex;justify-content:space-between;align-items:center;margin-bottom:55px}
+.nav{display:flex;gap:13px;padding:14px 15px;margin:7px 0;border-radius:10px;color:#9fb3cc;font-size:14px;text-decoration:none}.nav.active,.nav:hover{background:#142c49;color:white}
+main{margin-left:230px;padding:36px 4vw 60px;max-width:1550px}.top{display:flex;justify-content:space-between;align-items:center;margin-bottom:45px}
 .pill{border:1px solid #244568;background:#0d2036;color:#8bcaff;border-radius:30px;padding:9px 14px;font-size:12px}
-h1{font-size:42px;margin:0 0 10px;letter-spacing:-1.4px}.muted{color:#91a7c2;line-height:1.6}
-.hero{max-width:760px}.hero .muted{font-size:16px}
-.panel{margin-top:38px;padding:30px;background:linear-gradient(145deg,#101f34,#0c1728);border:1px solid #203b5a;border-radius:18px;max-width:850px;box-shadow:0 18px 55px #0003}
-.panel-head{display:flex;justify-content:space-between;align-items:center;margin-bottom:24px}
-h2{margin:0;font-size:20px}.label{display:block;font-size:13px;color:#a9bdd4;margin-bottom:10px}
-select{width:100%;padding:15px;background:#091525;border:1px solid #294563;border-radius:10px;color:#fff;font-size:15px;outline:none}
-button{border:0;border-radius:10px;padding:14px 22px;background:#1689ed;color:white;font-size:14px;font-weight:700;cursor:pointer}
-button:hover{background:#0874d2}button:disabled{opacity:.55;cursor:not-allowed}
-.actions{display:flex;gap:12px;align-items:center;margin-top:20px;flex-wrap:wrap}
-.secondary{background:#172a40;border:1px solid #2a4664}.secondary:hover{background:#203b59}
-.notice{margin-top:22px;padding:14px 16px;background:#0a192b;border:1px solid #203a57;border-radius:10px;color:#9db5d0;font-size:13px;line-height:1.6}
-.grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px;margin-top:22px;max-width:850px}
-.stat{padding:18px;background:#0d192a;border:1px solid #1b3049;border-radius:13px}.stat b{display:block;margin-bottom:6px}.stat small{color:#91a7c2}
-footer{margin-top:45px;color:#617994;font-size:12px}
-@media(max-width:800px){.sidebar{width:190px}.brand{font-size:18px}main{margin-left:190px;padding:30px 24px}h1{font-size:32px}.grid{grid-template-columns:1fr}}
+h1{font-size:39px;margin:0 0 9px;letter-spacing:-1px}.muted{color:#91a7c2;line-height:1.6}
+.hero{display:flex;justify-content:space-between;align-items:end;gap:20px}.hero p{max-width:660px}
+.layout{display:grid;grid-template-columns:minmax(0,1.4fr) minmax(280px,.8fr);gap:18px;margin-top:28px}
+.panel{padding:26px;background:linear-gradient(145deg,#101f34,#0c1728);border:1px solid #203b5a;border-radius:17px;box-shadow:0 18px 55px #0003}
+h2{margin:0 0 22px;font-size:19px}.label{display:block;font-size:13px;color:#a9bdd4;margin:16px 0 8px}
+input,select{width:100%;padding:13px 14px;background:#091525;border:1px solid #294563;border-radius:9px;color:#fff;font-size:14px;outline:none}
+.row{display:grid;grid-template-columns:1fr 1fr;gap:12px}.checks{display:flex;gap:20px;align-items:center;margin-top:17px;color:#afc2d8;font-size:13px}.checks input{width:auto}
+button{border:0;border-radius:10px;padding:14px 20px;background:#1689ed;color:white;font-size:14px;font-weight:700;cursor:pointer}
+button:hover{background:#0874d2}button:disabled{opacity:.55;cursor:not-allowed}.secondary{background:#172a40;border:1px solid #2a4664}.secondary:hover{background:#203b59}
+.actions{display:flex;gap:10px;align-items:center;margin-top:22px;flex-wrap:wrap}.notice{margin-top:18px;padding:13px 15px;background:#0a192b;border:1px solid #203a57;border-radius:10px;color:#9db5d0;font-size:13px;line-height:1.6;white-space:pre-wrap;max-height:190px;overflow:auto}
+.account{display:flex;justify-content:space-between;align-items:center;gap:12px;padding:14px;background:#0a192b;border:1px solid #203a57;border-radius:11px}
+.account b{display:block}.account small{color:#91a7c2}.full{width:100%}.small{font-size:12px;color:#8098b4;line-height:1.6}
+footer{margin-top:32px;color:#617994;font-size:12px}
+@media(max-width:950px){.sidebar{width:185px}.brand{font-size:18px}main{margin-left:185px;padding:28px 20px}.layout{grid-template-columns:1fr}.hero{display:block}}
 </style>
 </head>
 <body>
 <aside class="sidebar">
   <div class="brand">FLASHCLIENT</div>
-  <a class="nav active" href="#"><span>⌂</span> Home</a>
-  <a class="nav" href="#versions"><span>▦</span> Game versions</a>
-  <a class="nav" href="#accounts"><span>◉</span> Accounts</a>
-  <a class="nav" href="#settings"><span>⚙</span> Settings</a>
-  <a class="nav" href="https://flashclient.dpdns.org/"><span>↗</span> Website</a>
-  <a class="nav" href="https://discord.gg/9Tr3CB8bE9"><span>◌</span> Discord</a>
+  <a class="nav active" href="#home">⌂ &nbsp; Home</a>
+  <a class="nav" href="#game">▦ &nbsp; Game setup</a>
+  <a class="nav" href="#account">◉ &nbsp; Account</a>
+  <a class="nav" href="#settings">⚙ &nbsp; Settings</a>
+  <a class="nav" href="https://flashclient.dpdns.org/">↗ &nbsp; Website</a>
+  <a class="nav" href="https://discord.gg/9Tr3CB8bE9">◌ &nbsp; Discord</a>
 </aside>
-<main>
-  <div class="top"><span class="muted">WINDOWS EDITION</span><span class="pill">DESKTOP PREVIEW</span></div>
+<main id="home">
+  <div class="top"><span class="muted">WINDOWS EDITION</span><span class="pill">MINECRAFT JAVA</span></div>
   <section class="hero">
-    <h1>Welcome to FlashClient</h1>
-    <p class="muted">Your Minecraft Java Edition launcher for Windows. Choose a game version and manage your desktop setup.</p>
+    <div><h1>Welcome to FlashClient</h1><p class="muted">Install and launch Minecraft Java Edition with Vanilla, Forge, NeoForge, Fabric or Quilt. Java is managed automatically.</p></div>
+    <span class="pill" id="appState">Starting...</span>
   </section>
-  <section class="panel" id="versions">
-    <div class="panel-head"><h2>Game setup</h2><span class="pill">Windows x64</span></div>
-    <label class="label" for="version">Minecraft version</label>
-    <select id="version">
-      <option>1.21.11</option><option>1.21.10</option><option>1.21.4</option>
-      <option>1.20.6</option><option>1.20.4</option><option>1.19.4</option>
-      <option>1.18.2</option><option>1.16.5</option><option>1.12.2</option><option>1.8.9</option>
-    </select>
-    <div class="actions">
-      <button id="launch" disabled>Launch Minecraft</button>
-      <button class="secondary" id="refresh">Refresh selection</button>
-    </div>
-    <div class="notice" id="status" role="status">Desktop interface loaded. Game installation, Microsoft sign-in, mod-loader setup and launching are not connected yet.</div>
-  </section>
-  <div class="grid">
-    <div class="stat"><b>Java Edition</b><small>Desktop launcher target</small></div>
-    <div class="stat"><b>Windows x64</b><small>Installer package target</small></div>
-    <div class="stat"><b>FlashClient</b><small>Version 1.0.0 preview</small></div>
+  <div class="layout">
+    <section class="panel" id="game">
+      <h2>Game setup</h2>
+      <label class="label" for="version">Minecraft release</label>
+      <select id="version"><option>Loading versions...</option></select>
+      <div class="row">
+        <div><label class="label" for="loader">Mod loader</label><select id="loader">
+          <option value="vanilla">Vanilla</option><option value="fabric">Fabric</option><option value="forge">Forge</option><option value="neoforge">NeoForge</option><option value="quilt">Quilt</option>
+        </select></div>
+        <div><label class="label" for="loaderVersion">Loader build</label><input id="loaderVersion" placeholder="Required for mod loaders" disabled></div>
+      </div>
+      <div class="row">
+        <div><label class="label" for="minRam">Minimum RAM (MB)</label><input id="minRam" type="number" min="512" step="512" value="1024"></div>
+        <div><label class="label" for="maxRam">Maximum RAM (MB)</label><input id="maxRam" type="number" min="1024" step="512" value="4096"></div>
+      </div>
+      <div class="checks"><label><input id="fullscreen" type="checkbox"> Fullscreen</label></div>
+      <div class="actions"><button id="launch">Install &amp; Launch</button><button class="secondary" id="refresh">Refresh versions</button></div>
+      <div class="notice" id="status" role="status">Sign in with your Microsoft account to begin. The first launch downloads Minecraft files and the required Java runtime.</div>
+    </section>
+    <section class="panel" id="account">
+      <h2>Microsoft account</h2>
+      <div class="account"><div><b id="accountName">Not signed in</b><small id="accountHint">Minecraft: Java Edition ownership required</small></div><span class="pill" id="accountState">Offline</span></div>
+      <div class="actions"><button id="login" class="full">Sign in with Microsoft</button><button id="logout" class="secondary full" hidden>Sign out</button></div>
+      <div class="notice">Your Microsoft sign-in opens in a separate secure window. FlashClient does not ask you to type your Microsoft password into this interface.</div>
+      <p class="small">Only accounts that own Minecraft: Java Edition can play online. Use the official Microsoft sign-in flow.</p>
+      <div id="settings"><h2 style="margin-top:28px">Runtime</h2><p class="small">Java runtime: automatic selection and installation by Minecraft version.</p><p class="small">Game directory: %AppData%\.flashclient</p><p class="small">Account session: encrypted using Windows secure storage.</p></div>
+    </section>
   </div>
-  <footer>FlashClient Windows • Built with Electron</footer>
+  <footer>FlashClient Windows • Unofficial community launcher • Not affiliated with Mojang or Microsoft.</footer>
 </main>
 <script>
-const version = document.getElementById("version");
-const status = document.getElementById("status");
-document.getElementById("refresh").addEventListener("click", () => {
-  status.textContent = "Selected Minecraft version: " + version.value + ". Game launching is not enabled in this preview build.";
+const $ = id => document.getElementById(id);
+const status = $("status");
+let signedIn = false;
+let busy = false;
+
+function setStatus(message) { status.textContent = String(message); }
+function setAccount(account) {
+  signedIn = Boolean(account && account.name);
+  $("accountName").textContent = signedIn ? account.name : "Not signed in";
+  $("accountHint").textContent = signedIn ? "Microsoft account connected" : "Minecraft: Java Edition ownership required";
+  $("accountState").textContent = signedIn ? "Connected" : "Offline";
+  $("login").hidden = signedIn;
+  $("logout").hidden = !signedIn;
+  $("appState").textContent = signedIn ? "Ready to play" : "Sign-in required";
+  $("launch").disabled = !signedIn || busy;
+}
+
+async function loadVersions() {
+  $("refresh").disabled = true;
+  try {
+    const result = await window.flashClient.getVersions();
+    if (!result.success) throw new Error(result.error);
+    const select = $("version");
+    select.replaceChildren();
+    for (const item of result.versions) {
+      const option = document.createElement("option");
+      option.value = item.id;
+      option.textContent = item.id + (item.id === result.latest.release ? " (Latest)" : "");
+      select.append(option);
+    }
+    select.value = result.latest.release;
+    setStatus("Minecraft release list loaded. Select a version and click Install & Launch.");
+  } catch (error) {
+    setStatus("Version list error: " + error.message);
+  } finally { $("refresh").disabled = false; }
+}
+
+$("loader").addEventListener("change", () => {
+  const vanilla = $("loader").value === "vanilla";
+  $("loaderVersion").disabled = vanilla;
+  $("loaderVersion").required = !vanilla;
+  if (vanilla) $("loaderVersion").value = "";
 });
+$("refresh").addEventListener("click", loadVersions);
+
+$("login").addEventListener("click", async () => {
+  $("login").disabled = true;
+  setStatus("Opening Microsoft sign-in...");
+  try {
+    const result = await window.flashClient.login();
+    if (!result.success) throw new Error(result.error);
+    setAccount(result.account);
+    setStatus("Signed in as " + result.account.name + ". Choose a version and launch.");
+  } catch (error) { setStatus("Sign-in failed: " + error.message); }
+  finally { $("login").disabled = false; }
+});
+
+$("logout").addEventListener("click", async () => {
+  await window.flashClient.logout();
+  setAccount(null);
+  setStatus("Signed out.");
+});
+
+$("launch").addEventListener("click", async () => {
+  if (busy) return;
+  busy = true;
+  $("launch").disabled = true;
+  const settings = {
+    version: $("version").value,
+    loader: $("loader").value,
+    loaderVersion: $("loaderVersion").value.trim(),
+    minRam: Number($("minRam").value),
+    maxRam: Number($("maxRam").value),
+    fullscreen: $("fullscreen").checked
+  };
+  try {
+    const result = await window.flashClient.launch(settings);
+    if (!result.success) throw new Error(result.error);
+    setStatus("Minecraft is preparing. Download and installation progress will appear here.");
+  } catch (error) { setStatus("Launch error: " + error.message); }
+  finally { busy = false; $("launch").disabled = !signedIn; }
+});
+
+window.flashClient.on("flash:session-restored", setAccount);
+window.flashClient.on("flash:status", event => setStatus(event.message));
+window.flashClient.on("flash:error", event => setStatus("Error: " + event.message));
+window.flashClient.on("flash:game-event", event => {
+  const data = event.data;
+  if (event.event === "launch_download" && data?.total) {
+    setStatus("Downloading Minecraft files: " + data.total.amount + " files.");
+  } else if (event.event === "launch_install_loader") {
+    setStatus("Installing " + (data?.type || "mod loader") + "...");
+  } else if (event.event === "launch_check_java") {
+    setStatus("Checking and preparing Java runtime...");
+  } else if (event.event === "launch_launch") {
+    setStatus("Starting Minecraft " + (data?.minecraft?.version || "") + "...");
+  } else if (event.event === "launch_close") {
+    setStatus("Minecraft closed (exit code " + data + ").");
+    busy = false; $("launch").disabled = !signedIn;
+  } else if (event.event === "launch_crash") {
+    setStatus("Minecraft stopped unexpectedly. Check the game log for details.");
+    busy = false; $("launch").disabled = !signedIn;
+  } else if (event.event === "launch_data" && typeof data === "string") {
+    setStatus(data.slice(-2500));
+  }
+});
+
+(async () => {
+  setAccount(await window.flashClient.getSession());
+  await loadVersions();
+})();
 </script>
 </body>
 </html>
