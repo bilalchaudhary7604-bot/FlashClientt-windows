@@ -71,6 +71,38 @@ async function getVersions() {
   };
 }
 
+async function getLoaderVersions(gameVersion, loader) {
+  const game = String(gameVersion || "").trim();
+  if (!game) throw new Error("Select a Minecraft version first.");
+  if (loader === "fabric" || loader === "quilt") {
+    const base = loader === "fabric" ? "https://meta.fabricmc.net/v2" : "https://meta.quiltmc.org/v3";
+    const response = await fetch(base + "/versions/loader/" + encodeURIComponent(game));
+    if (!response.ok) throw new Error(loader + " versions are unavailable for Minecraft " + game);
+    const rows = await response.json();
+    return rows.map(row => row.loader.version).filter(Boolean);
+  }
+  if (loader === "forge") {
+    const response = await fetch("https://files.minecraftforge.net/net/minecraftforge/forge/promotions_slim.json");
+    if (!response.ok) throw new Error("Forge version list is unavailable.");
+    const data = await response.json();
+    const prefix = game + "-";
+    const versions = Object.entries(data.promos || {})
+      .filter(([key]) => key.startsWith(prefix))
+      .map(([, value]) => game + "-" + value);
+    return [...new Set(versions)].reverse();
+  }
+  if (loader === "neoforge") {
+    const response = await fetch("https://maven.neoforged.net/releases/net/neoforged/neoforge/maven-metadata.xml");
+    if (!response.ok) throw new Error("NeoForge version list is unavailable.");
+    const xml = await response.text();
+    const parts = game.replace(/^1\\./, "").split(".");
+    const prefix = parts.slice(0, 2).join(".") + ".";
+    return [...xml.matchAll(/<version>([^<]+)<\\/version>/g)]
+      .map(match => match[1]).filter(version => version.startsWith(prefix)).reverse();
+  }
+  return [];
+}
+
 function registerIpc() {
   ipcMain.handle("flash:session", () => safeAccount(account));
 
@@ -94,6 +126,11 @@ function registerIpc() {
   ipcMain.handle("flash:versions", async () => {
     try { return { success: true, ...(await getVersions()) }; }
     catch (error) { return { success: false, error: error?.message || "Version list unavailable." }; }
+  });
+
+  ipcMain.handle("flash:loader-versions", async (_event, gameVersion, loader) => {
+    try { return { success: true, versions: await getLoaderVersions(gameVersion, loader) }; }
+    catch (error) { return { success: false, error: error?.message || "Loader versions unavailable." }; }
   });
 
   ipcMain.handle("flash:launch", async (_event, settings) => {
