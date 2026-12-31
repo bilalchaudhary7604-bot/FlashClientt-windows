@@ -5,6 +5,7 @@ contextBridge.exposeInMainWorld("flashClient", Object.freeze({
   login: () => ipcRenderer.invoke("flash:login"),
   logout: () => ipcRenderer.invoke("flash:logout"),
   getVersions: () => ipcRenderer.invoke("flash:versions"),
+  getLoaderVersions: (gameVersion, loader) => ipcRenderer.invoke("flash:loader-versions", gameVersion, loader),
   launch: settings => ipcRenderer.invoke("flash:launch", settings),
   openUrl: url => ipcRenderer.invoke("flash:open-url", url),
   on(channel, callback) {
