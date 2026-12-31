@@ -52,7 +52,7 @@ footer{margin-top:32px;color:#617994;font-size:12px}
         <div><label class="label" for="loader">Mod loader</label><select id="loader">
           <option value="vanilla">Vanilla</option><option value="fabric">Fabric</option><option value="forge">Forge</option><option value="neoforge">NeoForge</option><option value="quilt">Quilt</option>
         </select></div>
-        <div><label class="label" for="loaderVersion">Loader build</label><input id="loaderVersion" placeholder="Required for mod loaders" disabled></div>
+        <div><label class="label" for="loaderVersion">Loader build</label><select id="loaderVersion" disabled><option value="">Select loader build</option></select></div>
       </div>
       <div class="row">
         <div><label class="label" for="minRam">Minimum RAM (MB)</label><input id="minRam" type="number" min="512" step="512" value="1024"></div>
@@ -91,6 +91,31 @@ function setAccount(account) {
   $("launch").disabled = !signedIn || busy;
 }
 
+async function loadLoaderVersions() {
+  const loader = $("loader").value;
+  const game = $("version").value;
+  const select = $("loaderVersion");
+  select.replaceChildren();
+  if (loader === "vanilla") {
+    select.disabled = true;
+    select.append(new Option("Not required", ""));
+    return;
+  }
+  select.disabled = true;
+  select.append(new Option("Loading builds...", ""));
+  try {
+    const result = await window.flashClient.getLoaderVersions(game, loader);
+    if (!result.success) throw new Error(result.error);
+    select.replaceChildren();
+    if (!result.versions.length) throw new Error("No compatible builds found for this game version.");
+    for (const build of result.versions) select.append(new Option(build, build));
+    select.disabled = false;
+  } catch (error) {
+    select.replaceChildren(new Option("No builds available", ""));
+    setStatus(error.message);
+  }
+}
+
 async function loadVersions() {
   $("refresh").disabled = true;
   try {
@@ -105,18 +130,15 @@ async function loadVersions() {
       select.append(option);
     }
     select.value = result.latest.release;
+    await loadLoaderVersions();
     setStatus("Minecraft release list loaded. Select a version and click Install & Launch.");
   } catch (error) {
     setStatus("Version list error: " + error.message);
   } finally { $("refresh").disabled = false; }
 }
 
-$("loader").addEventListener("change", () => {
-  const vanilla = $("loader").value === "vanilla";
-  $("loaderVersion").disabled = vanilla;
-  $("loaderVersion").required = !vanilla;
-  if (vanilla) $("loaderVersion").value = "";
-});
+$("loader").addEventListener("change", loadLoaderVersions);
+$("version").addEventListener("change", loadLoaderVersions);
 $("refresh").addEventListener("click", loadVersions);
 
 $("login").addEventListener("click", async () => {
@@ -144,7 +166,7 @@ $("launch").addEventListener("click", async () => {
   const settings = {
     version: $("version").value,
     loader: $("loader").value,
-    loaderVersion: $("loaderVersion").value.trim(),
+    loaderVersion: $("loaderVersion").value,
     minRam: Number($("minRam").value),
     maxRam: Number($("maxRam").value),
     fullscreen: $("fullscreen").checked
@@ -153,13 +175,12 @@ $("launch").addEventListener("click", async () => {
     const result = await window.flashClient.launch(settings);
     if (!result.success) throw new Error(result.error);
     setStatus("Minecraft is preparing. Download and installation progress will appear here.");
-  } catch (error) { setStatus("Launch error: " + error.message); }
-  finally { busy = false; $("launch").disabled = !signedIn; }
+  } catch (error) { busy = false; $("launch").disabled = !signedIn; setStatus("Launch error: " + error.message); }
 });
 
 window.flashClient.on("flash:session-restored", setAccount);
 window.flashClient.on("flash:status", event => setStatus(event.message));
-window.flashClient.on("flash:error", event => setStatus("Error: " + event.message));
+window.flashClient.on("flash:error", event => { busy = false; $("launch").disabled = !signedIn; setStatus("Error: " + event.message); });
 window.flashClient.on("flash:game-event", event => {
   const data = event.data;
   if (event.event === "launch_download" && data?.total) {
