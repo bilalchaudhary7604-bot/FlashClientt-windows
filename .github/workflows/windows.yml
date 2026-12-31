@@ -3,8 +3,7 @@ name: FlashClient Windows Build
 on:
   workflow_dispatch:
   push:
-    branches:
-      - v3_openjdk
+    branches: [v3_openjdk]
     paths:
       - "windows/**"
       - ".github/workflows/windows.yml"
